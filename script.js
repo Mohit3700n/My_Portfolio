@@ -1,7 +1,7 @@
 // Add your contact details and profile URLs here. Leave unused links empty.
 const portfolioLinks = {
-    email: '',
-    phone: '',
+    email: 'prajapatimohit057@gmail.com',
+    phone: '7558446589',
     github: 'https://github.com/Mohit3700n',
     linkedin: 'https://www.linkedin.com/in/mohit-prajapati-941626309',
     twitter: '',
