@@ -108,7 +108,7 @@ const projects = [
         icon: 'fa-solid fa-robot',
         theme: 'project-chatbot',
         repo: 'https://github.com/Mohit3700n/CampusChatbot.git',
-        demo: ''
+        demo: 'https://campuschatbot-y2ng.onrender.com/'
     },
     {
         title: 'LOCAL GO – E-Commerce Website',
